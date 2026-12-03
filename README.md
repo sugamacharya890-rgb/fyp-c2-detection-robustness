@@ -44,7 +44,7 @@ The detailed plan is in the [experiment card](docs/experiment_card.md).
 
 ## Schedule
 
-Team meetings are held every Thursday.
+
 
 ![Gantt chart](docs/img/gantt.png)
 
