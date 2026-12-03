@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+
+# Lab safety: never commit captures, implants, VM images or Sliver material
+*.pcap
+*.pcapng
+*.cap
+data/raw/*
+!data/raw/.gitkeep
+implants/
+*.exe
+*.dll
+*.elf
+*.bin
+*.ova
+*.ovf
+*.vdi
+*.vmdk
+*.vbox
+*.iso
+.sliver/
+.sliver-client/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

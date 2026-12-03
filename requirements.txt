@@ -1,0 +1,6 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+flask
+# Pin exact versions once the lab is built (pip freeze > requirements.txt).
